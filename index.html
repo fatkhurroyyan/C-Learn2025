@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 2</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: poppins, sans-serif;
+    }
+
+    body {
+      background-color: #F5F5F5;
+    }
+
+    nav {
+      background-color: #ffffff;
+      padding: 12px;
+      box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+
+    section {
+      background-color: #ffffff;
+      width: 60%;
+      padding: 20px;
+      margin: 24px auto;
+      border-radius: 8px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.01);
+    }
+
+    h2 {
+      margin: auto;
+      text-align: center;
+      color: #333333;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-top: 8px;
+      margin-bottom: 16px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: end;
+    }
+
+    .cancel {
+      padding: 10px 20px;
+      margin: 8px;
+      border: none;
+      border-radius: 4px;
+      background-color: #DC3545;
+      color: white;
+      cursor: pointer;
+    }
+
+    .cancel:hover {
+      background-color: #c82333;
+    }
+
+    .submit {
+      padding: 10px 20px;
+      margin: 8px;
+      border: none;
+      border-radius: 4px;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+
+    .submit:hover {
+      background-color: #0069d9;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+    }
+
+    th {
+      background-color: #1c1c1c;
+      padding: 8px;
+      color: white;
+      text-align: left;
+    }
+
+    td {
+      padding: 8px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h3>Cheva Week 01 - HTML & CSS</h3>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Form Pendataan</h2>
+      <p>Nama</p>
+      <input type="text" name="nama" id="nama" placeholder="Masukkan Nama Anda">
+      <p>NIM</p>
+      <input type="text" name="nim" id="nim" placeholder="Masukkan NIM Anda">
+      <p>Angkatan</p>
+      <input type="text" name="angkatan" id="angkatan" placeholder="Masukkan Angkatan Anda">
+      <br><br>
+      <div class="button-group">
+        <button class="cancel">Cancel</button>
+        <button class="submit">Submit</button>
+      </div>
+
+    </section>
+    <section>
+      <h2>
+        Table data
+      </h2>
+      <table>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>NIM</th>
+          <th>Angkatan</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Budi</td>
+          <td>1302990000</td>
+          <td>1999</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Cahyo</td>
+          <td>1302212000</td>
+          <td>2021</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Dudi</td>
+          <td>1302301040</td>
+          <td>2020</td>
+        </tr>
+    </section>
+  </main>
+</body>
+
+</html>
